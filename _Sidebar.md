@@ -10,8 +10,8 @@
 
 **SDK Modules**
   
-  * [Client](https://opendxl.github.io/opendxl-mar-client-python/pydoc/dxlmarclient.client.html)
-    * [Constants](https://opendxl.github.io/opendxl-mar-client-python/pydoc/dxlmarclient.constants.html)
+  * [Client](TODO)
+    * [Constants](TODO)
 
 **Examples**
 
