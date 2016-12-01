@@ -27,5 +27,6 @@
 
 >**A:** This typically occurs due to the Python client not having permission to send messages to the `/mcafee/service/tie/file/reputation/set` topic (for files) and the `/mcafee/service/tie/cert/reputation/set` topic (for certificates).
 >
->TODO
+> The following page provides an example of authorizing a Python client to send messages to an _authorization group_. While the example is based on McAfee Active Response (MAR), the instructions are the same with the exception of swapping the `TIE Server Set Enterprise Reputation` _authorization group_ in place of `Active Response Server API`:
 >
+> [https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html](https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html)
