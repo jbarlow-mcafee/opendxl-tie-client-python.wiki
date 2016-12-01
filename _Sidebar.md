@@ -16,6 +16,5 @@
 **Examples**
 
 * Basic
-  * [[Basic Search Example]]
-  * [[Basic Paging Example]]
+  * [[Basic Get Reputation Example]]
  
