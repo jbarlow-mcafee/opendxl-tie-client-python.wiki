@@ -25,15 +25,11 @@ with DxlClient(config) as client:
         comment="Reputation override set via OpenDXL")
 ```
 
-Once a connection is established to the DXL fabric, a `TieClient` instance is created
-which will be used to communicate with the TIE DXL services.
+Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
 
-A new _trust level_ is established for the file by invoking the
-`set_file_reputation()` method of the `TieClient`
-instance along with the _hash values_ used to identify the file.
+A new _trust level_ is established for the file by invoking the `set_file_reputation()` method of the `TieClient` instance along with the _hash values_ used to identify the file.
 
-The `filename` and `comment` are optional, but are useful in identifying the file that is associated
-with the hashes (especially if the file did not previously exist in the TIE repository).
+The `filename` and `comment` are optional, but are useful in identifying the file that is associated with the hashes (especially if the file did not previously exist in the TIE repository).
 
 ### Output
 
