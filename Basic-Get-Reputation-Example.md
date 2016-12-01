@@ -55,51 +55,51 @@ JSON.
 The output should appear similar to the following:
 
 ```python
-        Notepad.exe reputations:
-        {
-            "1": {
-                "attributes": {
-                    "2120340": "2139160704"
-                },
-                "createDate": 1480455704,
-                "providerId": 1,
-                "trustLevel": 99
-            },
-            "3": {
-                "attributes": {
-                    "2101652": "126",
-                    "2102165": "1476902802",
-                    "2111893": "135",
-                    "2114965": "4",
-                    "2139285": "73183493944770750"
-                },
-                "createDate": 1476902802,
-                "providerId": 3,
-                "trustLevel": 99
-            }
-        }
+Notepad.exe reputations:
+{
+    "1": {
+        "attributes": {
+            "2120340": "2139160704"
+        },
+        "createDate": 1480455704,
+        "providerId": 1,
+        "trustLevel": 99
+    },
+    "3": {
+        "attributes": {
+            "2101652": "126",
+            "2102165": "1476902802",
+            "2111893": "135",
+            "2114965": "4",
+            "2139285": "73183493944770750"
+        },
+        "createDate": 1476902802,
+        "providerId": 3,
+        "trustLevel": 99
+    }
+}
 
-        EICAR reputations:
-        {
-            "1": {
-                "attributes": {
-                    "2120340": "2139162632"
-                },
-                "createDate": 1480616574,
-                "providerId": 1,
-                "trustLevel": 1
-            },
-            "3": {
-                "attributes": {
-                    "2101652": "16",
-                    "2102165": "1476902803",
-                    "2111893": "135",
-                    "2114965": "0",
-                    "2139285": "73183493944770750"
-                },
-                "createDate": 1476902803,
-                "providerId": 3,
-                "trustLevel": 0
-            }
-        }
+EICAR reputations:
+{
+    "1": {
+        "attributes": {
+            "2120340": "2139162632"
+        },
+        "createDate": 1480616574,
+        "providerId": 1,
+        "trustLevel": 1
+    },
+    "3": {
+        "attributes": {
+            "2101652": "16",
+            "2102165": "1476902803",
+            "2111893": "135",
+            "2114965": "0",
+            "2139285": "73183493944770750"
+        },
+        "createDate": 1476902803,
+        "providerId": 3,
+        "trustLevel": 0
+    }
+}
 ```
