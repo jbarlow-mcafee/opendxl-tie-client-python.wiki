@@ -108,7 +108,7 @@ EICAR reputations:
 
 The sample outputs the file reputation for two files.
 
-The _key+ for each entry in the `dict` (dictionary) corresponds to a particular _provider_ of the
+The _key_ for each entry in the `dict` (dictionary) corresponds to a particular _provider_ of the
 associated _reputation_. The list of _file reputation providers_ can be found in the
 `FileProvider` constants class.
 
