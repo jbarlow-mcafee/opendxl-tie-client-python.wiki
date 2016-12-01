@@ -33,7 +33,7 @@ The `filename` and `comment` are optional, but are useful in identifying the fil
 
 ### Output
 
-If the `set reputation` operation succeeds the following message will be displayed:
+If the _set reputation_ operation succeeds the following message will be displayed:
 
 ```python
 Succeeded.
