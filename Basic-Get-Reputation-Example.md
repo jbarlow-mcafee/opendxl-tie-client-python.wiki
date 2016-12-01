@@ -108,8 +108,8 @@ EICAR reputations:
 
 The sample outputs the file reputation for two files.
 
-The `key` for each entry in the `dict` (dictionary) corresponds to a particular `provider` of the
-associated `reputation`. The list of `file reputation providers` can be found in the
+The _key+ for each entry in the `dict` (dictionary) corresponds to a particular _provider_ of the
+associated _reputation_. The list of _file reputation providers_ can be found in the
 `FileProvider` constants class.
 
 The first file queried in the TIE service is “notepad.exe”. The McAfee Global Threat Intelligence (GTI) service is
