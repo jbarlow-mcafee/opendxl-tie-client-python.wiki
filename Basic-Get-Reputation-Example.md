@@ -27,7 +27,8 @@ with DxlClient(config) as client:
             HashType.MD5: "f2c7bb8acc97f92e987a2d4087d021b1"
         })
     print "Notepad.exe reputations:"
-    print json.dumps(reputations_dict, sort_keys=True, indent=4, separators=(',', ': ')) + "\n"
+    print json.dumps(reputations_dict, 
+                     sort_keys=True, indent=4, separators=(',', ': ')) + "\n"
 
     #
     # Request and display reputation for EICAR
@@ -38,7 +39,8 @@ with DxlClient(config) as client:
             HashType.MD5: "44d88612fea8a8f36de82e1278abb02f"
         })
     print "EICAR reputations:"
-    print json.dumps(reputations_dict, sort_keys=True, indent=4, separators=(',', ': '))
+    print json.dumps(reputations_dict, 
+                     sort_keys=True, indent=4, separators=(',', ': '))
 ```
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created
