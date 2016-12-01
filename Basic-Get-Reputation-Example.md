@@ -105,3 +105,18 @@ EICAR reputations:
     }
 }
 ```
+
+The sample outputs the file reputation for two files.
+
+The `key` for each entry in the ``dict`` (dictionary) corresponds to a particular `provider` of the
+associated `reputation`. The list of `file reputation providers` can be found in the
+``dxltieclient.constants.FileProvider`` constants class.
+
+The first file queried in the TIE service is “notepad.exe”. The McAfee Global Threat Intelligence (GTI) service is
+identified in the results as ``"providerId" : 1``. The trust level associated with the GTI response
+(``"trustLevel": 99``) indicates that the file is known good.
+
+The second file queried in the TIE service is the “EICAR Standard Anti-Virus Test File”. The trust level associated
+with the GTI response (``"trustLevel": 1``) indicates that the file is known bad.
+
+See the ``dxltieclient.constants.TrustLevel`` constants class for the list of standard trust levels.
