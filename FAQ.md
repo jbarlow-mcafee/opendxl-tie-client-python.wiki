@@ -25,7 +25,7 @@
 
 **Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", attempting to set the reputation of a file/certificate</a>
 
->**A:** This typically occurs due to the Python client not having permission to send messages to the `/mcafee/service/tie/file/reputation/set` topic.
+>**A:** This typically occurs due to the Python client not having permission to send messages to the `/mcafee/service/tie/file/reputation/set` topic (for files) and the `/mcafee/service/tie/cert/reputation/set` topic (for certificates).
 >
 >TODO
 >
