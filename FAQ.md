@@ -1,7 +1,7 @@
 # General FAQ
 
 * [I am having trouble running the samples, what can I do to debug them?](#debugsamples)
-* [I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to set the reputation for a file/certificate](#waittimeoutexception)
+* [I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to set the reputation of a file/certificate](#waittimeoutexception)
 
 # General
 
@@ -23,7 +23,7 @@
 >     logging.getLogger().setLevel(logging.DEBUG)
 >     ```
 
-**Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to use the client library/samples</a>
+**Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", attempting to set the reputation of a file/certificate</a>
 
 >**A:** TODO 
 >
