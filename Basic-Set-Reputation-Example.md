@@ -15,7 +15,7 @@ with DxlClient(config) as client:
     # Create the McAfee Threat Intelligence Exchange (TIE) client
     tie_client = TieClient(client)
 
-    # Set the enterprise reputation for notepad.exe to Known Trusted
+    # Set the enterprise reputation (trust level) for notepad.exe to Known Trusted
     tie_client.set_file_reputation(
         TrustLevel.KNOWN_TRUSTED,
         {
