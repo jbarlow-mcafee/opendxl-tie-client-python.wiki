@@ -37,7 +37,7 @@ The list of returned systems are iterated, displaying the system’s GUID along 
 
 The output should appear similar to the following:
 
-```python
+```
 Systems that have referenced the file:
 
     {3a6f574a-3e6f-436d-acd4-bcde336b054d}: 2016-10-07 13:54:52
