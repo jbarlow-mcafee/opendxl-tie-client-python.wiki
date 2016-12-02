@@ -23,7 +23,7 @@ with DxlClient(config) as client:
             HashType.MD5: "f2c7bb8acc97f92e987a2d4087d021b1"
         },
         filename="notepad.exe",
-        comment="Reputation override set via OpenDXL")
+        comment="Reputation set via OpenDXL")
 ```
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
