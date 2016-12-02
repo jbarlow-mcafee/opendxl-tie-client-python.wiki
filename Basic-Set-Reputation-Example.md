@@ -16,11 +16,12 @@ with DxlClient(config) as client:
     tie_client = TieClient(client)
 
     # Set the enterprise reputation for notepad.exe to Known Trusted
-    tie_client.set_file_reputation({
+    tie_client.set_file_reputation(
+        TrustLevel.KNOWN_TRUSTED,
+        {
             HashType.SHA1: "7eb0139d2175739b3ccb0d1110067820be6abd29",
             HashType.MD5: "f2c7bb8acc97f92e987a2d4087d021b1"
         },
-        TrustLevel.KNOWN_TRUSTED,
         filename="notepad.exe",
         comment="Reputation override set via OpenDXL")
 ```
