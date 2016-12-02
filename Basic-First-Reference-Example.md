@@ -24,7 +24,7 @@ with DxlClient(config) as client:
     print "\nSystems that have referenced the file:\n"
     for system in system_list:
         print "\t" + system[FirstRefProp.SYSTEM_GUID] + ": " + \
-              FileEnterpriseAttrib.to_localtime_string(system[FirstRefProp.DATE])
+              to_localtime_string(system[FirstRefProp.DATE])
 ```
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
