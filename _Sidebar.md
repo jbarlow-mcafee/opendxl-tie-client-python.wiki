@@ -10,8 +10,8 @@
 
 **SDK Modules**
   
-  * [Client](TODO)
-    * [Constants](TODO)
+  * [Client](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.client.html)
+    * [Constants](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.constants.html)
 
 **Examples**
 
