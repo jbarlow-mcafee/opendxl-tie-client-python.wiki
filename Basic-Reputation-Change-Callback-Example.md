@@ -1,3 +1,3 @@
 This sample demonstrates registering a `ReputationChangeCallback` with the
-DXL fabric to receive `reputation change` events sent by the `McAfee Threat Intelligence Exchange` (TIE) DXL service
-when the `reputation` of a file or certificate changes.
+DXL fabric to receive _reputation change_ events sent by the _McAfee Threat Intelligence Exchange_ (TIE) DXL service
+when the _reputation_ of a file or certificate changes.
