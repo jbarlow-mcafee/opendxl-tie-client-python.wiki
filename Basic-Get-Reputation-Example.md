@@ -23,8 +23,9 @@ with DxlClient(config) as client:
     #
     reputations_dict = \
         tie_client.get_file_reputation({
+            HashType.MD5: "f2c7bb8acc97f92e987a2d4087d021b1",
             HashType.SHA1: "7eb0139d2175739b3ccb0d1110067820be6abd29",
-            HashType.MD5: "f2c7bb8acc97f92e987a2d4087d021b1"
+            HashType.SHA256: "142e1d688ef0568370c37187fd9f2351d7ddeda574f8bfa9b0fa4ef42db85aa2"
         })
     print "Notepad.exe reputations:"
     print json.dumps(reputations_dict, 
@@ -35,8 +36,10 @@ with DxlClient(config) as client:
     #
     reputations_dict = \
         tie_client.get_file_reputation({
+            HashType.MD5: "44d88612fea8a8f36de82e1278abb02f",
             HashType.SHA1: "3395856ce81f2b7382dee72602f798b642f14140",
-            HashType.MD5: "44d88612fea8a8f36de82e1278abb02f"
+            HashType.SHA256: "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"
+
         })
     print "EICAR reputations:"
     print json.dumps(reputations_dict, 
@@ -69,9 +72,9 @@ Notepad.exe reputations:
     },
     "3": {
         "attributes": {
-            "2101652": "126",
+            "2101652": "232",
             "2102165": "1476902802",
-            "2111893": "135",
+            "2111893": "241",
             "2114965": "4",
             "2139285": "73183493944770750"
         },
@@ -93,9 +96,9 @@ EICAR reputations:
     },
     "3": {
         "attributes": {
-            "2101652": "16",
+            "2101652": "119",
             "2102165": "1476902803",
-            "2111893": "135",
+            "2111893": "242",
             "2114965": "0",
             "2139285": "73183493944770750"
         },
