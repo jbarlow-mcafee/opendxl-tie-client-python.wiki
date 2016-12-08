@@ -113,8 +113,8 @@ The first line displays the DXL topic that the event was received on. In this pa
 
 The _reputation change_ information is separated into 4 distinct sections:
 
-  **Hash values**
-    A `dict` (dictionary) of hashes that identify the file or certificate whose reputation has changed.
+**Hash values**
+>A `dict` (dictionary) of hashes that identify the file or certificate whose reputation has changed.
 
 ### New reputations
 
