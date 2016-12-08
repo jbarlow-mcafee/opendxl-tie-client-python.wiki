@@ -48,3 +48,62 @@ reputation change events. When a reputation change event occurs this method will
 Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
 
 An instance of the derived callback is constructed and registered with both the `add_file_reputation_change_callback` and `add_certificate_reputation_change_callback` methods to receive file and certificate reputation change events.
+
+### Output
+
+When a reputation change event is received the output should appear similar to the following:
+
+```
+Reputation change on topic: /mcafee/event/tie/file/repchange/broadcast
+{
+    "hashes": {
+        "md5": "f2c7bb8acc97f92e987a2d4087d01221",
+        "sha1": "7eb0139d2175739b3ccb0d1110067820be6abd2b"
+    },
+    "newReputations": {
+        "1": {
+            "attributes": {
+                "2120340": "0"
+            },
+            "createDate": 1480551590,
+            "providerId": 1,
+            "trustLevel": 0
+        },
+        "3": {
+            "attributes": {
+                "2101652": "0",
+                "2102165": "1480551374",
+                "2111893": "244",
+                "2114965": "1",
+                "2139285": "73183493944770750"
+            },
+            "createDate": 1480551374,
+            "providerId": 3,
+            "trustLevel": 99
+        }
+    },
+    "oldReputations": {
+        "1": {
+            "attributes": {
+                "2120340": "0"
+            },
+            "createDate": 1480551590,
+            "providerId": 1,
+            "trustLevel": 0
+        },
+        "3": {
+            "attributes": {
+                "2101652": "0",
+                "2102165": "1480551374",
+                "2111893": "244",
+                "2114965": "1",
+                "2139285": "73183493944770750"
+            },
+            "createDate": 1480551374,
+            "providerId": 3,
+            "trustLevel": 0
+        }
+    },
+    "updateTime": 1481222923
+}
+```
