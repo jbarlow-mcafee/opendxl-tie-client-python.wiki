@@ -17,14 +17,15 @@ with DxlClient(config) as client:
     # Get the list of systems that have referenced the file
     system_list = \
         tie_client.get_file_first_references({
+            HashType.MD5: FILE_MD5,
             HashType.SHA1: FILE_SHA1,
-            HashType.MD5: FILE_MD5
+            HashType.SHA256: FILE_SHA256
         })
 
     print "\nSystems that have referenced the file:\n"
     for system in system_list:
         print "\t" + system[FirstRefProp.SYSTEM_GUID] + ": " + \
-              FirstRefProp.to_localtime_string(system[FirstRefProp.DATE])
+                FirstRefProp.to_localtime_string(system[FirstRefProp.DATE])
 ```
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
