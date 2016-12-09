@@ -43,7 +43,7 @@ detection events. When a detection occurs this method will display the topic tha
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created.
 
-An instance of the derived callback is constructed and registered with the `add_file_detection_callback` and method to receive file detection events.
+An instance of the derived callback is constructed and registered with the `add_file_detection_callback` method to receive file detection events.
 
 ### Output
 
