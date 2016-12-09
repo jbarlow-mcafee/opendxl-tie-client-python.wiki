@@ -11,6 +11,7 @@
 **SDK Modules**
   
   * [Client](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.client.html)
+    * [Callbacks](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.callbacks.html)
     * [Constants](https://opendxl.github.io/opendxl-tie-client-python/pydoc/dxltieclient.constants.html)
 
 **Examples**
