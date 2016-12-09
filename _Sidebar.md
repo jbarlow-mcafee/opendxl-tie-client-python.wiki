@@ -17,8 +17,10 @@
 **Examples**
 
 * Basic
-  * [[Basic Get Reputation Example]]
-  * [[Basic Set Reputation Example]]
-  * [[Basic First Reference Example]]
-  * [[Basic Reputation Change Callback Example]]
+  * Service Invocations
+    * [[Basic Get Reputation Example]]
+    * [[Basic Set Reputation Example]]
+    * [[Basic First Reference Example]]
+  * Events
+    * [[Basic Reputation Change Callback Example]]
  
