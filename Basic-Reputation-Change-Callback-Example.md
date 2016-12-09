@@ -45,7 +45,7 @@ with DxlClient(config) as client:
 A derived class from `ReputationChangeCallback` is defined which overrides the `on_reputation_change` method to handle
 reputation change events. When a reputation change event occurs this method will display the topic that the event was received on and dump the reputation change details.
 
-Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
+Once a connection is established to the DXL fabric, a `TieClient` instance is created.
 
 An instance of the derived callback is constructed and registered with both the `add_file_reputation_change_callback` and `add_certificate_reputation_change_callback` methods to receive file and certificate reputation change events.
 
