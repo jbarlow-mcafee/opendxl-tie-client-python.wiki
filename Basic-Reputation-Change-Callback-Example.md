@@ -53,7 +53,7 @@ An instance of the derived callback is constructed and registered with both the 
 
 When a reputation change event is received the output should appear similar to the following:
 
-```
+```python
 Reputation change on topic: /mcafee/event/tie/file/repchange/broadcast
 {
     "hashes": {
