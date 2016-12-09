@@ -60,7 +60,7 @@ Detection on topic: /mcafee/event/tie/file/detection
         "sha256": "414bb16b10ece2db2d8448cb9f313f80cb77c310ca0c19ee03c73cba0c16fedb"
     },
     "localReputation": 1,
-    "name": "FOCUS_MALWARE2.EXE",
+    "name": "TEST_MALWARE.EXE",
     "remediationAction": 5
 }
 ```
