@@ -66,22 +66,12 @@ Detection on topic: /mcafee/event/tie/file/detection
 ```
 
 The first line displays the DXL topic that the event was received on. In this particular case it is,
-"`/mcafee/event/tie/file/repchange/broadcast`", which indicates that this is a _file_ reputation change event.
+"`/mcafee/event/tie/file/detection`", which indicates that this is a _file_ detection event.
 
-The _reputation change_ information is separated into 4 distinct sections:
+The following information is included in the _detection_ ``dict`` (dictionary):
 
-**Hash values**
-
-A `dict` (dictionary) of hashes that identify the file or certificate whose reputation has changed.
-
-**New reputations**
-
-The new _Reputations_ for the file or certificate whose reputation has changed as a Python `dict` (dictionary).
-
-**Old reputations**
-
-The previous _Reputations_ for the file or certificate whose reputation has changed as a Python `dict` (dictionary).
-
-**Change time**
-
-The time the reputation change occurred.
+* System the detection occurred on
+* Time the detection occurred (Epoch time)
+* File that triggered the detection (file name and associated hashes)
+* Reputation value that was calculated locally which triggered the detection
+* Remediation action that occurred in response to the detection
