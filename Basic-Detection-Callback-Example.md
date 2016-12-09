@@ -47,60 +47,21 @@ An instance of the derived callback is constructed and registered with the `add_
 
 ### Output
 
-When a reputation change event is received the output should appear similar to the following:
+When a detection event is received the output should appear similar to the following:
 
 ```python
-Reputation change on topic: /mcafee/event/tie/file/repchange/broadcast
+Detection on topic: /mcafee/event/tie/file/detection
 {
+    "agentGuid": "{68125cd6-a5d8-11e6-348e-000c29663178}",
+    "detectionTime": 1481301796,
     "hashes": {
-        "md5": "f2c7bb8acc97f92e987a2d4087d01221",
-        "sha1": "7eb0139d2175739b3ccb0d1110067820be6abd2b"
+        "md5": "eb5e2b9dc51817a086d7b97eb52410ab",
+        "sha1": "435dfd470f727437c7cb4f07cba1f9a1f4272656",
+        "sha256": "414bb16b10ece2db2d8448cb9f313f80cb77c310ca0c19ee03c73cba0c16fedb"
     },
-    "newReputations": {
-        "1": {
-            "attributes": {
-                "2120340": "0"
-            },
-            "createDate": 1480551590,
-            "providerId": 1,
-            "trustLevel": 0
-        },
-        "3": {
-            "attributes": {
-                "2101652": "0",
-                "2102165": "1480551374",
-                "2111893": "244",
-                "2114965": "1",
-                "2139285": "73183493944770750"
-            },
-            "createDate": 1480551374,
-            "providerId": 3,
-            "trustLevel": 99
-        }
-    },
-    "oldReputations": {
-        "1": {
-            "attributes": {
-                "2120340": "0"
-            },
-            "createDate": 1480551590,
-            "providerId": 1,
-            "trustLevel": 0
-        },
-        "3": {
-            "attributes": {
-                "2101652": "0",
-                "2102165": "1480551374",
-                "2111893": "244",
-                "2114965": "1",
-                "2139285": "73183493944770750"
-            },
-            "createDate": 1480551374,
-            "providerId": 3,
-            "trustLevel": 0
-        }
-    },
-    "updateTime": 1481222923
+    "localReputation": 1,
+    "name": "FOCUS_MALWARE2.EXE",
+    "remediationAction": 5
 }
 ```
 
