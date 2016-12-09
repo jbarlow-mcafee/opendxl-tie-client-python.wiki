@@ -1,4 +1,4 @@
-This sample demonstrates registering a `DetectionCallback` with the DXL fabric to receive _detection_ events in response to _detections_ occurring on managed systems.
+This sample demonstrates registering a `DetectionCallback` with the DXL fabric to receive _detection_ events when _detections_ occur on managed systems.
 
 The majority of the sample code is shown below:
 
