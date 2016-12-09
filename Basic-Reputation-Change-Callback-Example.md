@@ -109,7 +109,7 @@ Reputation change on topic: /mcafee/event/tie/file/repchange/broadcast
 ```
 
 The first line displays the DXL topic that the event was received on. In this particular case it is,
-"`/mcafee/event/tie/file/repchange/broadcast`", which indicates that this is a _file+ reputation change event.
+"`/mcafee/event/tie/file/repchange/broadcast`", which indicates that this is a _file_ reputation change event.
 
 The _reputation change_ information is separated into 4 distinct sections:
 
