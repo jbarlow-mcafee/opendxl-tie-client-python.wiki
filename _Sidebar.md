@@ -20,7 +20,7 @@
   * Service Invocations
     * [[Basic Get Reputation Example]]
     * [[Basic Set Reputation Example]]
-    * [[Basic First Reference Example]]
+    * [[Basic First References Example]]
   * Events
     * [[Basic Reputation Change Callback Example]]
  
