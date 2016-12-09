@@ -41,7 +41,7 @@ with DxlClient(config) as client:
 A derived class from `DetectionCallback` is defined which overrides the `on_detection` method to handle
 detection events. When a detection occurs this method will display the topic that the event was received on and dump the detection details.
 
-Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the DXL fabric.
+Once a connection is established to the DXL fabric, a `TieClient` instance is created.
 
 An instance of the derived callback is constructed and registered with the `add_file_detection_callback` and method to receive file detection events.
 
