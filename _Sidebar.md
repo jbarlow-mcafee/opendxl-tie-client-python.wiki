@@ -23,4 +23,5 @@
     * [[Basic First References Example]]
   * Events
     * [[Basic Reputation Change Callback Example]]
+    * [[Basic Detection Callback Example]]
  
