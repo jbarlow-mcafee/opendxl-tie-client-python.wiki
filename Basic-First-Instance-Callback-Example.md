@@ -1,4 +1,4 @@
-This sample demonstrates registering a `FirstInstanceCallback` with the DXL fabric. The callback will receive _first instance_ events when files are found for the first time within the local enterprise on managed systems.
+This sample demonstrates registering a `FirstInstanceCallback` with the DXL fabric. The callback will receive _first instance_ events when files are encountered for the first time within the local enterprise.
 
 The majority of the sample code is shown below:
 
