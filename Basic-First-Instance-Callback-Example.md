@@ -5,16 +5,16 @@ The majority of the sample code is shown below:
 ### Sample Code
 
 ```python
-class MyDetectionCallback(DetectionCallback):
+class MyFirstInstanceCallback(FirstInstanceCallback):
     """
-    My detection callback
+    My first instance callback
     """
-    def on_detection(self, detection_dict, original_event):
+    def on_first_instance(self, first_instance_dict, original_event):
         # Display the DXL topic that the event was received on
-        print "Detection on topic: " + original_event.destination_topic
+        print "First instance on topic: " + original_event.destination_topic
 
         # Dump the dictionary
-        print json.dumps(detection_dict,
+        print json.dumps(first_instance_dict,
                          sort_keys=True, indent=4, separators=(',', ': '))
 
 # Create the client
@@ -26,14 +26,14 @@ with DxlClient(config) as client:
     # Create the McAfee Threat Intelligence Exchange (TIE) client
     tie_client = TieClient(client)
 
-    # Create detection callback
-    detection_callback = MyDetectionCallback()
+    # Create first instance callback
+    first_instance_callback = MyFirstInstanceCallback()
 
-    # Register detection callback with the client
-    tie_client.add_file_detection_callback(detection_callback)
+    # Register first instance callback with the client
+    tie_client.add_file_first_instance_callback(first_instance_callback)
 
     # Wait forever
-    print "Waiting for detection events..."
+    print "Waiting for first instance events..."
     while True:
         time.sleep(60)
 ```
