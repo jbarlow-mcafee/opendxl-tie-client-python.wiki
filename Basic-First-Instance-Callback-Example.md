@@ -38,12 +38,12 @@ with DxlClient(config) as client:
         time.sleep(60)
 ```
 
-A derived class from `DetectionCallback` is defined which overrides the `on_detection` method to handle
-detection events. When a detection occurs this method will display the topic that the event was received on and dump the detection details.
+A derived class from `FirstInstanceCallback` is defined which overrides the `on_first_instance` method to handle
+first instance events. When a new file is encountered within the local enterprise this method will display the topic that the event was received on and dump the first instance details.
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created.
 
-An instance of the derived callback is constructed and registered with the `add_file_detection_callback` method to receive file detection events.
+An instance of the derived callback is constructed and registered with the `add_file_first_instance_callback` method to receive file first instance events.
 
 ### Output
 
