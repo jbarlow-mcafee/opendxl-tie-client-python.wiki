@@ -47,31 +47,26 @@ An instance of the derived callback is constructed and registered with the `add_
 
 ### Output
 
-When a detection event is received the output should appear similar to the following:
+When a first instance event is received the output should appear similar to the following:
 
 ```python
-Detection on topic: /mcafee/event/tie/file/detection
+First instance on topic: /mcafee/event/tie/file/firstinstance
 {
     "agentGuid": "{68125cd6-a5d8-11e6-348e-000c29663178}",
-    "detectionTime": 1481301796,
     "hashes": {
-        "md5": "eb5e2b9dc51817a086d7b97eb52410ab",
-        "sha1": "435dfd470f727437c7cb4f07cba1f9a1f4272656",
-        "sha256": "414bb16b10ece2db2d8448cb9f313f80cb77c310ca0c19ee03c73cba0c16fedb"
+        "md5": "31dbe8cc443d2ca7fd236ac00a52fb17",
+        "sha1": "2d6ca45061b7972312e00e5933fdff95bb90b61b",
+        "sha256": "aa3c461d4c21a392e372d0d6ca4ceb1e4d88098d587659454eaf4d93c661880f"
     },
-    "localReputation": 1,
-    "name": "TEST_MALWARE.EXE",
-    "remediationAction": 5
+    "name": "MORPH.EXE"
 }
 ```
 
 The first line displays the DXL topic that the event was received on. In this particular case it is,
-"`/mcafee/event/tie/file/detection`", which indicates that this is a _file_ detection event.
+"`/mcafee/event/tie/file/firstinstance`", which indicates that this is a _file_ first instance event.
 
 The following information is included in the _detection_ ``dict`` (dictionary):
 
-* System the detection occurred on
-* Time the detection occurred (Epoch time)
-* File that triggered the detection (file name and associated hashes)
-* Reputation value that was calculated locally which triggered the detection
-* Remediation action that occurred in response to the detection
+* System the first instance of the file was found on
+* File information (file name and associated hashes)
+
