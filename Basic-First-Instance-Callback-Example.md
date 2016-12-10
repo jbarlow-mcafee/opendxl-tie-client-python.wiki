@@ -65,7 +65,7 @@ First instance on topic: /mcafee/event/tie/file/firstinstance
 The first line displays the DXL topic that the event was received on. In this particular case it is,
 "`/mcafee/event/tie/file/firstinstance`", which indicates that this is a _file_ first instance event.
 
-The following information is included in the _detection_ ``dict`` (dictionary):
+The following information is included in the _first instance_ ``dict`` (dictionary):
 
 * System the first instance of the file was found on
 * File information (file name and associated hashes)
