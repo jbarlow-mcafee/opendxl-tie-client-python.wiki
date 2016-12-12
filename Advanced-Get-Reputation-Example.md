@@ -105,3 +105,68 @@ instance along with the hash values that are used to identify the certificate.
 
 Once reputations are received, the constants classes in the `dxltieclient.constants` package are
 used to examine specific fields within the reputation responses.
+
+### Output
+
+The output should appear similar to the following:
+
+```python
+File reputation response:
+    Global Threat Intelligence (GTI) trust level: 99
+    Enterprise prevalence: 242
+    First contact: 2016-10-19 11:46:42
+
+Full file reputation response:
+{
+    "1": {
+        "attributes": {
+            "2120340": "2139160704"
+        },
+        "createDate": 1480455704,
+        "providerId": 1,
+        "trustLevel": 99
+    },
+    "3": {
+        "attributes": {
+            "2101652": "242",
+            "2102165": "1476902802",
+            "2111893": "251",
+            "2114965": "4",
+            "2139285": "73183493944770750"
+        },
+        "createDate": 1476902802,
+        "providerId": 3,
+        "trustLevel": 99
+    }
+}
+
+Certificate reputation response:
+    Global Threat Intelligence (GTI) trust level: 99
+    Enterprise prevalence: 12
+    First contact: 2016-10-12 17:28:34
+
+Full certificate reputation response:
+{
+    "2": {
+        "attributes": {
+            "2108821": "94",
+            "2109077": "1454912619",
+            "2117524": "0",
+            "2120596": "0"
+        },
+        "createDate": 1476318514,
+        "providerId": 2,
+        "trustLevel": 99
+    },
+    "4": {
+        "attributes": {
+            "2109333": "12",
+            "2109589": "1476318514",
+            "2139285": "73183493944770750"
+        },
+        "createDate": 1476318514,
+        "providerId": 4,
+        "trustLevel": 0
+    }
+}
+```
