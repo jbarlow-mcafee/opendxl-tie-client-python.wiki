@@ -103,7 +103,7 @@ To request the reputation of the certificate, a call is made to the
 `get_certificate_reputation()` method of the `TieClient`
 instance along with the hash values that are used to identify the certificate.
 
-Once reputations are received, the constants classes in the `dxltieclient.constants` package are
+Once reputations are received, the constants classes in the `dxltieclient.constants` module are
 used to examine specific fields within the reputation responses.
 
 ### Output
