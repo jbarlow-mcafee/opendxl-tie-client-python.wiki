@@ -170,3 +170,12 @@ Full certificate reputation response:
     }
 }
 ```
+
+The sample outputs the reputation information for a file and a certificate.
+
+In addition to dumping all of the reputation information received, this sample pulls out three specific
+properties for the file and certificate:
+
+    * The Global Threat Intelligence (GTI) Trust Level
+    * The prevalence of the file or certificate within the enterprise
+    * The first time the the file or certificate was found within the enterprise
