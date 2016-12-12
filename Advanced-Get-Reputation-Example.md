@@ -91,3 +91,17 @@ with DxlClient(config) as client:
     print "\nFull certificate reputation response:\n" + \
           json.dumps(reputations_dict, sort_keys=True, indent=4, separators=(',', ': '))
 ```
+
+Once a connection is established to the DXL fabric, a `TieClient` instance is created
+which will be used to communicate with the TIE DXL services.
+
+To request the reputation of the file, a call is made to the
+`get_file_reputation()` method of the `TieClient`
+instance along with the hash values that are used to identify the file.
+
+To request the reputation of the certificate, a call is made to the
+`get_certificate_reputation()` method of the `TieClient`
+instance along with the hash values that are used to identify the certificate.
+
+Once reputations are received, the constants classes in the `dxltieclient.constants` package are
+used to examine specific fields within the reputation responses.
