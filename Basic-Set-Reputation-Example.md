@@ -25,7 +25,7 @@ with DxlClient(config) as client:
         filename="notepad.exe",
         comment="Reputation set via OpenDXL")
 
-    print "Succeeded."
+    print("Succeeded.")
 ```
 
 Once a connection is established to the DXL fabric, a `TieClient` instance is created which will be used to communicate with the TIE DXL services.
